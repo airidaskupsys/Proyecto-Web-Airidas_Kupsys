@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evento 1</title>
+    <link rel="icon" href="./fotos/Eclipse-logo.png">
+    <link rel="stylesheet" href="eventos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <section class="cabecera">
+        <h1>
+            RESERVA    
+        </h1>
+    </section>
+
+    <section class="entradas" onmouseover="Mostrar()" onmouseout="Ocultar()">
+        <img id="imagen" src="./Carteles/Cartel3.jpg" alt="Evento1" onclick="Mostrar()">
+
+        <div class="info-reserva">
+            <h1>
+                RESERVA TUS ENTRADAS AQUÍ
+            </h1>
+            <h2>
+                Esta reserva viene solo entrada para el evento que sale en el cartel. No se admiten devoluciones
+            </h2>
+            <section class="reserva">
+                <a href="Contacto.html">RESERVAR</a>
+            </section>
+        </div>
+    </section>
+
+    <section class="Volver">
+        <a href="base.html">Volver</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Eclipse Club</p>
+        <img src="./fotos/Luna eclipse.jpg" alt="">
+    </footer>
+
+    <script>
+        function Mostrar() {
+            var elemento = document.getElementById("imagen");
+            elemento.style.visibility = "visible";
+            elemento.style.opacity = "1";
+        }
+        function Ocultar() {
+            var elemento = document.getElementById("imagen");
+            elemento.style.visibility = "hidden";
+            elemento.style.opacity = "0";
+        }
+    </script>
+
+</body>
+</html>

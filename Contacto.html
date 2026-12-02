@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de incidencias informáticas</title>
+    <link rel="stylesheet" href="Contacto.css">
+    <link rel="icon" href="./fotos/Luna eclipse.jpg">
+
+</head>
+
+<body>
+    <header>
+        <h1 class="Contacto">Contacto</h1>
+    </header>
+
+    <main>
+        <fieldset>
+            <legend>
+                ¡Contactanos para eventos,cumpleaños,reservas!
+            </legend>
+            <p>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" minlength="2"
+                    maxlength="40" required>
+            </p>
+            <p>
+                <label for="apellidos">Apellidos:</label>
+                <input type="text" id="apellidos" name="apellidos" placeholder="Escribe tus apellidos" required>
+            </p>
+            <p>
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="nombre@gmail.com" required>
+            </p>
+            <p>
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="600 000 000">
+
+            </p>
+            <p>
+                <label for="fecha">Fecha de la incidencia:</label>
+                <input type="date" id="fecha" name="fecha">
+            </p>
+            <p>
+                <label for="equipo">Número de personas:</label>
+                <input type="number" id="equipo" name="equipo" min="0" max="100" value="1">
+            </p>
+            <p>
+                <label for="tipo">Tipo de Entrada:</label>
+                <select id="tipo" name="tipo">
+                    <option value="General">General</option>
+                    <option value="Con copa">Con copa</option>
+                    <option value="Mesa reservada">Mesa reservada</option>
+                    <option value="VIP">VIP</option>
+                    <option value="Balcón VIP">Balcon</option>
+                </select>
+            </p>
+            <p>
+                <label for="tipo">Evento:</label>
+                <select name="tipo" id="tipo">
+                    <option value="Evento 1">Evento 1</option>
+                    <option value="Evento 2">Evento 2</option>
+                    <option value="Evento 3">Evento 3</option>
+                </select>
+            </p>
+            <p>
+                <label for="archivo">Adjuntar una captura o documento/DNI:</label>
+                <input type="file" id="archivo" name="archivo">
+            </p>
+
+
+
+            <p>
+                <label for="mensaje">Pon un comentario que tengamos que tener en cuenta</label>
+                <textarea id="mensaje" name="mensaje" rows="6" cols="50" placeholder="Escribe tu comentario aquí"
+                    minlength="10" maxlength="500"></textarea>
+            </p>
+            <p>
+                <label>
+                    <input type="checkbox" name="aceptar" value="si" required>
+                    Confirmo que los datos son correctos.
+                </label>
+            </p>
+
+            <p>
+                <button type="submit">Enviar incidencia</button>
+                <button type="reset">Limpiar formulario</button>
+                <button type="button">Otro botón</button>
+            </p>
+        </fieldset>
+        </form>
+    </main>
+    <section class="mapa">
+        <h2>
+            ¿Dónde estamos? <br>
+            Ven a visitarnos
+        </h2>
+
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3687.6055684552584!2d-74.223089974543!3d22.443866929583237!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8934fd7dadab6253%3A0x8d40b9fca4d1ff4f!2sRick%20Roll%20Island!5e0!3m2!1ses!2ses!4v1796162264594!5m2!1ses!2ses"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin">
+
+        </iframe>
+
+    </section>
+
+    <section class="Volver">
+        <a href="base.html">Volver</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Eclipse Club</p>
+        <img src="./fotos/Luna eclipse.jpg" alt="">
+    </footer>
+
+</body>
+
+</html>

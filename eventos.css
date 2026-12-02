@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    background: url(./fotos/fondo.jpg);
+    color: white;
+    font-family: "Permanent Marker", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.cabecera {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    width: 60%;
+    margin-top: 2rem;
+    background-color: black;
+    padding: 10px;
+    border: 2px solid white;
+    border-radius: 15px;
+    box-shadow: 
+        -8px -8px 20px #ff2fa0,
+         8px  8px 20px #00e5ff;
+}
+
+.entradas {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    padding: 2rem;
+    background-color: black;
+    border: 2px solid white;
+    margin-left: 2rem;
+    margin-top: 3rem;
+    margin-right: 2rem;
+    border-radius: 15px;
+    box-shadow: 
+        -8px -8px 20px #ff2fa0,
+         8px  8px 20px #00e5ff;
+}
+
+.entradas img {
+    width: 200px;
+    height: auto;
+    border-radius: 15px;
+    border: 2px solid white;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.reserva {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.entradas h1 {
+    font-size: 1.5rem;
+}
+
+.info-reserva h2 {
+    margin-top: 3rem;
+}
+
+.reserva a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    border: 2px solid white;
+    padding: 12px 25px;
+    border-radius: 15px;
+    box-shadow:
+        -8px -8px 20px #ff2fa0,
+         8px  8px 20px #00e5ff;
+}
+
+.reserva a:hover {
+    transition: 0.3s;
+    scale: 1.10;
+    box-shadow: 
+        -12px -12px 15px #ff2fa0,
+         12px  12px 15px #00e5ff;
+}
+
+.Volver {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.Volver a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    border: 2px solid white;
+    padding: 12px 25px;
+    border-radius: 15px;
+    box-shadow:
+        -8px -8px 20px #ff2fa0,
+         8px  8px 20px #00e5ff;
+}
+
+.Volver a:hover {
+    transition: 0.3s;
+    scale: 1.10;
+    box-shadow:
+        -12px -12px 30px #ff2fa0,
+         12px  12px 30px #00e5ff;
+}
+
+footer {
+    background-color: black;
+    border: white solid 2px;
+    padding: 2rem;
+    margin: 8rem auto 2rem;
+    text-align: center;
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer img {
+    height: 100px;
+}
+
+@media (max-width: 900px) {
+    .cabecera {
+        width: 80%;
+    }
+
+    .entradas {
+        gap: 2rem;
+        padding: 1.5rem;
+        margin-left: 1.5rem;
+        margin-right: 1.5rem;
+    }
+
+    .entradas img {
+        width: 180px;
+    }
+
+    .entradas h1 {
+        font-size: 1.3rem;
+    }
+
+    .info-reserva h2 {
+        font-size: 1.1rem;
+        margin-top: 2rem;
+    }
+
+    .reserva {
+        margin-top: 2rem;
+    }
+
+    footer {
+        width: 90%;
+    }
+}
+
+@media (max-width: 600px) {
+    .cabecera {
+        width: 90%;
+        margin-top: 1.5rem;
+        font-size: 0.9rem;
+    }
+
+    .entradas {
+        flex-direction: column;
+        text-align: center;
+        gap: 2rem;
+        padding: 1.5rem;
+        margin: 2rem 1rem;
+    }
+
+    .entradas img {
+        width: 80%;
+        height: auto;
+    }
+
+    .entradas h1 {
+        font-size: 1.2rem;
+    }
+
+    .info-reserva h2 {
+        font-size: 1rem;
+        margin-top: 1.5rem;
+    }
+
+    .reserva {
+        margin-top: 2rem;
+        gap: 1rem;
+    }
+
+    .reserva a {
+        padding: 10px 20px;
+    }
+
+    .Volver {
+        margin: 2rem 0;
+    }
+
+    footer {
+        width: 90%;
+        padding: 1.5rem;
+        margin-top: 4rem;
+    }
+}
+
+

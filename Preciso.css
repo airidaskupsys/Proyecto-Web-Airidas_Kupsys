@@ -1,0 +1,195 @@
+* {
+    margin: 0px;
+    box-sizing: border-box;
+    padding: 0px;
+}
+
+body {
+
+    background-color: black;
+    background-image: url("./fotos/fondo.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: auto;
+    color: white;
+    margin-top: 2rem;
+}
+
+h1 {
+
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 70px;
+    background-color: black;
+    border-radius: 15px;
+    border: white solid 2px;
+    padding: 10px;
+    width: 12rem;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow:
+        -8px -8px 20px #ff2fa0,
+         8px  8px 20px #00e5ff;
+}
+
+.tabla-scroll {
+    overflow-x: auto;
+    padding: 10px;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 30px auto;
+    background: black;
+    box-shadow:
+        -8px -8px 20px #ff2fa0,
+         8px  8px 20px #00e5ff;
+}
+
+th, td {
+    border: white solid 2px;
+    padding: 12px 16px;
+    text-align: center;
+}
+
+.precios-stats {
+    width: 80%;
+    max-width: 850px;
+    margin: 3.5rem auto 2rem;
+    padding: 2rem;
+    background-color: black;
+    border: 2px solid white;
+    border-radius: 15px;
+    box-shadow:
+        -8px -8px 20px #ff2fa0,
+         8px  8px 20px #00e5ff;
+}
+
+.precios-stats .heading {
+    font-size: 1.4rem;
+    display: block;
+    margin-bottom: 0.6rem;
+    text-shadow:
+        -4px -4px 12px #ff2fa0,
+         4px  4px 12px #00e5ff;
+}
+
+.precios-stats .checked {
+    
+    color: #00e5ff;
+}
+
+.precios-stats p {
+    margin-top: 0.6rem;
+}
+
+.precios-stats hr {
+    border: 0;
+    height: 3px;
+    margin: 1.2rem 0 1.8rem;
+    background: linear-gradient(90deg, #ff2fa0, #00e5ff);
+    border-radius: 5px;
+}
+
+.precios-stats .side {
+    float: left;
+    width: 22%;
+    margin-top: 12px;
+}
+
+.precios-stats .middle {
+    float: left;
+    width: 58%;
+    margin-top: 12px;
+}
+
+.precios-stats .right {
+    text-align: right;
+    width: 20%;
+}
+
+.precios-stats .row::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.precios-stats .bar-container {
+    width: 100%;
+    background-color: #222;
+    border: 1px solid white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.precios-stats .bar-10  { width: 85%; height: 18px; background: linear-gradient(90deg,#ff2fa0, #00e5ff); }
+.precios-stats .bar-15  { width: 65%; height: 18px; background: linear-gradient(90deg, #ff2fa0, #00e5ff); }
+.precios-stats .bar-35  { width: 45%; height: 18px; background: linear-gradient(90deg, #ff2fa0, #00e5ff); }
+.precios-stats .bar-100 { width: 25%; height: 18px; background: linear-gradient(90deg, #ff2fa0, #00e5ff); }
+.precios-stats .bar-400 { width: 12%; height: 18px; background: linear-gradient(90deg, #ff2fa0, #00e5ff); }
+
+.Volver {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.Volver a {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border: 2px solid white;
+    border-radius: 20px;
+    box-shadow:
+        -8px -8px 20px #ff2fa0,
+         8px  8px 20px #00e5ff;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.Volver a:hover {
+    transform: scale(1.08);
+    box-shadow:
+        -12px -12px 30px #ff2fa0,
+         12px  12px 30px #00e5ff;
+}
+
+footer {
+
+    background-color: black;
+    border: white solid 2px;
+    padding: 2rem;
+    margin: 8rem auto 2rem;
+    text-align: center;
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 15px;
+}
+
+footer img {
+    height: 100px;
+}
+
+@media (max-width: 600px) {
+    .precios-stats {
+        width: 92%;
+        padding: 1.2rem;
+    }
+
+    .precios-stats .side,
+    .precios-stats .middle,
+    .precios-stats .right {
+        width: 100%;
+        text-align: left;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 1rem;
+        width: 92%;
+        
+    }
+}
